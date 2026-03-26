@@ -1,0 +1,1 @@
+Copy-Item "$env:USERPROFILE\Desktop\prueba.txt" -Destination "$env:USERPROFILE\Documents\Backup\"
